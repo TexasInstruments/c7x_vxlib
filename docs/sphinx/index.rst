@@ -6,7 +6,7 @@ VXLIB — C7\ :sup:`™` Image Processing Library
 VXLIB is TI's optimized image-processing library for the **C7™** DSP architecture.
 It provides a suite of kernels targeting the C7™ vector and streaming engines (SE/SA),
 enabling high-throughput image processing operations such as filtering, convolution,
-morphology, and pixel arithmetic on TI SoCs such as AM62D and AM275.
+morphology, and pixel arithmetic on TI SoCs such as AM62D, AM275 and AM283.
 
 Each kernel ships in two variants selected at init time via the
 ``VXLIB_FUNCTION_OPT`` / ``VXLIB_FUNCTION_NATC`` enum in the kernel's ``InitArgs``:
@@ -34,7 +34,7 @@ Each kernel ships in two variants selected at init time via the
       :link: perf/index
       :link-type: doc
 
-      Measured kernel cycle counts on C7504 (AM62D) and C7524 (AM275).
+      Measured kernel cycle counts on C7504 (AM62D) and C7524 (AM275/AM283).
 
    .. grid-item-card:: :si-icon:`material/file-tree` Repository Layout
       :link: repository_layout
