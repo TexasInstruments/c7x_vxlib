@@ -130,15 +130,15 @@ VXLIB_minMaxLoc_init_checkParams(VXLIB_kernelHandle              handle,
  *               @ref VXLIB_minMaxLoc_exec is called.
  *
  *  @param [in]      handle         : Active handle to the kernel
- *  @param [in]      pIn[]          : Pointer to array containing input image
+ *  @param [in]      pIn            : Pointer to array containing input image
  *  @param [in,out]  pMinVal        : Pointer to Minimum value in the image
  *  @param [in,out]  pMaxVal        : Pointer to Maximum value in the image
  *  @param [in,out]  pMinCount      : Ponter to total number of detected minimum values in the image (optional)
  *  @param [in,out]  pMaxCount      : Ponter to total number of detected maximum values in the image (optional)
  *  @param [in]      pMinLocCapacity : Allocated array size of minLoc array.
  *  @param [in]      pMaxLocCapacity :  Allocated array size of maxLoc array.
- *  @param [in,out]  pMinLoc[]      : Pointer to coordinates of minimum values in the image (x,y) (optional)
- *  @param [in,out]  pMaxLoc[]      : Pointer to coordinates of maximum values in the image (x,y) (optional)
+ *  @param [in,out]  pMinLoc        : Pointer to coordinates of minimum values in the image (x,y) (optional)
+ *  @param [in,out]  pMaxLoc        : Pointer to coordinates of maximum values in the image (x,y) (optional)
  *  @param [in]      pStartX        : Starting x coordinate in the image corresponding to the src pointer
  *  @param [in]      pStartY        : Starting y coordinate in the image corresponding to the src pointer
  *
@@ -167,15 +167,15 @@ VXLIB_STATUS VXLIB_minMaxLoc_exec_checkParams(VXLIB_kernelHandle handle,
  *               @ref VXLIB_minMaxLoc_exec
  *
  *  @param [in]      handle         : Active handle to the kernel
- *  @param [in]      pIn[]          : Pointer to array containing input image
+ *  @param [in]      pIn            : Pointer to array containing input image
  *  @param [in,out]  pMinVal        : Pointer to Minimum value in the image
  *  @param [in,out]  pMaxVal        : Pointer to Maximum value in the image
  *  @param [in,out]  pMinCount      : Ponter to total number of detected minimum values in the image (optional)
  *  @param [in,out]  pMaxCount      : Ponter to total number of detected maximum values in the image (optional)
  *  @param [in]      pMinLocCapacity : Allocated array size of minLoc array.
  *  @param [in]      pMaxLocCapacity :  Allocated array size of maxLoc array.
- *  @param [in,out]  pMinLoc[]      : Pointer to coordinates of minimum values in the image (x,y) (optional)
- *  @param [in,out]  pMaxLoc[]      : Pointer to coordinates of maximum values in the image (x,y) (optional)
+ *  @param [in,out]  pMinLoc        : Pointer to coordinates of minimum values in the image (x,y) (optional)
+ *  @param [in,out]  pMaxLoc        : Pointer to coordinates of maximum values in the image (x,y) (optional)
  *  @param [in]      pStartX        : Starting x coordinate in the image corresponding to the src pointer
  *  @param [in]      pStartY        : Starting y coordinate in the image corresponding to the src pointer
  *
